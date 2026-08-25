@@ -1,0 +1,2 @@
+My CITS1501 lab 04 notes.
+Learning Git today.
